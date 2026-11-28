@@ -170,7 +170,7 @@
     "st_confluencia": "bear"
   },
   "_vol_extrema_ZECUSDT": false,
-  "_forming_ZECUSDT": "none",
+  "_forming_ZECUSDT": "short",
   "_b_1h_ZECUSDT": false,
   "ZECUSDT": {
     "grade": "none",
@@ -180,16 +180,26 @@
     "st_confluencia": "bear"
   },
   "_vol_extrema_XMRUSDT": false,
-  "_forming_XMRUSDT": "short",
-  "_b_1h_XMRUSDT": false,
+  "_trade_count": {
+    "2026-11-28": 1
+  },
+  "_trade_XMRUSDT": {
+    "entry": 420.0047,
+    "sl": 427.718,
+    "tp1": 408.4347,
+    "tp2": 400.7214,
+    "tp3": 389.1514,
+    "direction": "short",
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false
+  },
   "XMRUSDT": {
-    "grade": "none",
+    "grade": "B",
     "blocked": false,
     "stc_warn": false,
     "st_direction": "bear",
     "st_confluencia": "bear"
   },
-  "_consecutive_expired": 0,
-  "_circuit_breaker_sent": false,
-  "_circuit_breaker_date": "2026-11-28"
+  "_consecutive_expired": 0
 }
