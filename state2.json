@@ -89,9 +89,6 @@
     "stc_warn": false,
     "st_direction": "bull"
   },
-  "_trade_count": {
-    "2027-01-02": 1
-  },
   "_atr_extreme_NEARUSDT": false,
   "_forming_NEARUSDT": "none",
   "NEARUSDT": {
@@ -162,7 +159,6 @@
     "stc_warn": false,
     "st_direction": "bull"
   },
-  "_atr_extreme_XMRUSDT": true,
   "_forming_XMRUSDT": "none",
   "_b_1h_XMRUSDT": false,
   "XMRUSDT": {
@@ -171,7 +167,5 @@
     "stc_warn": false,
     "st_direction": "bull"
   },
-  "_consecutive_expired": 0,
-  "_circuit_breaker_sent": false,
-  "_circuit_breaker_date": "2027-01-02"
+  "_consecutive_expired": 0
 }
